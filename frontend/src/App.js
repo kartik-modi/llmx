@@ -142,7 +142,7 @@ function PipelineCanvas({ onRun, project, setProject, validating, setValidating 
                 </ul>
               </div>
             )}
-            {isValid &amp;&amp; hints.length === 0 &amp;&amp; (
+            {isValid && hints.length === 0 && (
               <div className="text-sm text-green-700 bg-green-50 border border-green-200 rounded p-2 flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4" /> Graph looks good. You can run!
               </div>
