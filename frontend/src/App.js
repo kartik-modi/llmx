@@ -172,7 +172,7 @@ function PipelineCanvas({ onRun, project, setProject, validating, setValidating 
   );
 }
 
-function JobsPanel({ onReadyModel }) {
+function JobsPanel({ onReadyModel, jobFromRun }) {
   const [jobs, setJobs] = useState([]);
   const [loading, setLoading] = useState(false);
   const [activeJob, setActiveJob] = useState(null);
