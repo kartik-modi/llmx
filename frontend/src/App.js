@@ -108,7 +108,7 @@ function PipelineCanvas({ onRun, project, setProject, validating, setValidating 
           </div>
         </CardContent>
       </Card>
-      {idx &lt; nodes.length - 1 &amp;&amp; (
+      {idx < nodes.length - 1 &amp;&amp; (
         <div className="ml-3 h-6 border-l-2 border-dashed border-neutral-300" />
       )}
     </div>
