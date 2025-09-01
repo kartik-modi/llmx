@@ -198,7 +198,7 @@ function JobsPanel({ onReadyModel }) {
       if (aj) {
         setActiveJob(aj);
         fetchLogs(aj.id);
-        if (aj.status === "completed" &amp;&amp; aj.model_id) {
+        if (aj.status === "completed" && aj.model_id) {
           onReadyModel(aj.model_id);
         }
       }
