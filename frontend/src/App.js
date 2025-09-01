@@ -209,7 +209,7 @@ function JobsPanel({ onReadyModel, jobFromRun }) {
     }
   }, 1000);
 
-  const attachJob = (job) => {
+  const attachJob = (job) => { if (!job) return;
     setJobs(prev => [job, ...prev.filter(j => j.id !== job.id)]);
     setActiveJob(job);
     fetchLogs(job.id);
