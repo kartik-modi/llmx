@@ -256,7 +256,7 @@ function JobsPanel({ onReadyModel }) {
               <>
                 <div className="flex items-center gap-3">
                   <div className={`text-xs px-2 py-1 rounded ${activeJob.status === 'completed' ? 'bg-green-100 text-green-700' : activeJob.status === 'running' ? 'bg-blue-100 text-blue-700' : activeJob.status === 'failed' ? 'bg-red-100 text-red-700' : 'bg-amber-100 text-amber-700'}`}>{activeJob.status}</div>
-                  {loading &amp;&amp; <Loader2 className="w-4 h-4 animate-spin text-neutral-500" />}
+                  {loading && <Loader2 className="w-4 h-4 animate-spin text-neutral-500" />}
                 </div>
                 <div className="text-sm">
                   <div>Metrics: {activeJob.metrics ? JSON.stringify(activeJob.metrics) : "{}"}</div>
