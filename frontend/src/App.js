@@ -134,7 +134,7 @@ function PipelineCanvas({ onRun, project, setProject, validating, setValidating 
               <Button variant="secondary" onClick={validate} disabled={validating}>{validating ? <Loader2 className="w-4 h-4 animate-spin" /> : "Validate"}</Button>
               <Button onClick={runPipeline}><Play className="w-4 h-4" /> Run</Button>
             </div>
-            {hints.length &gt; 0 &amp;&amp; (
+            {hints.length > 0 && (
               <div className="text-sm text-amber-700 bg-amber-50 border border-amber-200 rounded p-3">
                 <div className="font-medium mb-1 flex items-center gap-2"><AlertCircle className="w-4 h-4" /> Fix to run:</div>
                 <ul className="list-disc pl-5 space-y-1">
